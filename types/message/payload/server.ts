@@ -1,6 +1,7 @@
 import type { BasePayload, RequestPayload, ResponsePayload } from './base';
 import type { Rule } from '../../rule';
 import type { PlayerDeck } from '../../game/deck';
+import type { MatchingMode } from '../../matching';
 
 export interface RoomOpenRequestPayload extends RequestPayload {
   type: 'RoomOpenRequest';
@@ -13,14 +14,7 @@ export interface RoomOpenResponsePayload extends ResponsePayload {
   roomId: string;
 }
 
-/**
- * マッチングモード
- * - freedom: 制限なし。全カード使用可能。
- * - standard: Ver.1.2以降。同名カード3枚まで。
- * - legacy: Ver.1.4EX3以前。1stジョーカー、手札加算方式。
- * - limited: デッキ合計オリジナリティ100以上必須。
- */
-export type MatchingMode = 'freedom' | 'standard' | 'legacy' | 'limited';
+export type { MatchingMode };
 
 /**
  * マッチング開始リクエストペイロード

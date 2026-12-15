@@ -5,6 +5,7 @@
 import type { IPlayer } from '../../game';
 import type { Choices } from '../../game/system';
 import type { Rule } from '../../rule';
+import type { MatchingMode, MatchingModeDefinition } from '../../matching';
 import type { BasePayload } from './base';
 import type { ErrorCode } from '../../../constant/error';
 
@@ -178,7 +179,7 @@ export interface MatchingSuccessPayload extends BasePayload {
   type: 'MatchingSuccess';
   roomId: string;
   opponentName: string;
-  mode: 'freedom' | 'standard' | 'legacy' | 'limited';
+  mode: MatchingMode;
 }
 
 /**
@@ -187,12 +188,10 @@ export interface MatchingSuccessPayload extends BasePayload {
  */
 export interface MatchingStatusPayload extends BasePayload {
   type: 'MatchingStatus';
-  queues: {
-    freedom: number;
-    standard: number;
-    legacy: number;
-    limited: number;
-  };
+  /** モード ID ごとの待機人数 */
+  queues: Record<MatchingMode, number>;
+  /** 現在受け付けているモードの定義（並び順どおり） */
+  modes: MatchingModeDefinition[];
   timestamp: number;
   activeGames: number;
 }

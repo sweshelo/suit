@@ -44,6 +44,12 @@ export interface Rule {
   }
   debug?: {
     enable: boolean;
+    /**
+     * デバッグ操作（DebugDraw / DebugMake / DebugDrive）を受け付けるか。
+     * enable が true のときだけ意味を持つ。省略時は true（従来の挙動）。
+     * false にすると reveal による情報公開だけが有効になる。
+     */
+    actions?: boolean;
     reveal: {
       opponent: {
         deck: boolean;
