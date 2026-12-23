@@ -78,6 +78,14 @@ export type VisualEffectPayloadBody = {
 } | {
   effect: 'block';
   blockerId: string;
+} | {
+  // カードのレベルアップ演出 (フィールド・手札・トリガーゾーン共通)
+  effect: 'level-up';
+  cardId: string;
+} | {
+  // オーバーライドによるレベルアップ演出 (level-up の終盤に OVERRIDE 表示を重ねる)
+  effect: 'override';
+  cardId: string;
 }
 
 export type VisualEffectPayload = {
