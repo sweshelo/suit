@@ -42299,5 +42299,1358 @@
       "number": 0
     },
     "gauge": "特大"
+  },
+  {
+    "id": "AI-001",
+    "name": "火薬玉のポン太",
+    "rarity": "c",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "珍獣"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "■しけった導火線\nこのカードがあなたのトリガーゾーンで破壊された時、対戦相手のユニットからランダムで1体に3000ダメージを与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-001.jpg",
+    "info": {
+      "version": 29,
+      "number": 1
+    },
+    "code": 1681,
+    "visible": 1
+  },
+  {
+    "id": "AI-002",
+    "name": "火吹きトカゲ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "ドラゴン"
+    ],
+    "cost": 2,
+    "bp": [
+      4000,
+      5000,
+      6000
+    ],
+    "ability": "■ひとくち火炎放射\nこのユニットがフィールドに出た時、あなたのトリガーゾーンにカードが2枚以上ある場合、対戦相手のユニットを1体選ぶ。それに3000ダメージを与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-002.jpg",
+    "info": {
+      "version": 29,
+      "number": 2
+    },
+    "code": 1682,
+    "visible": 1
+  },
+  {
+    "id": "AI-003",
+    "name": "鬼火の弓取り",
+    "rarity": "uc",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "侍",
+      "不死"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■消えずの火矢\nこのユニットがアタックした時、対戦相手のユニットを1体選ぶ。それに【呪傷】を与え、3000ダメージを与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-003.jpg",
+    "info": {
+      "version": 29,
+      "number": 3
+    },
+    "code": 1683,
+    "visible": 1
+  },
+  {
+    "id": "AI-004",
+    "name": "花火師カギヤ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "魔導士"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■起動・玉込め\nあなたの手札を1枚選んで捨てる。そうした場合、［火薬玉のポン太］を1枚作成し、あなたのトリガーゾーンにセットする。",
+    "originality": 0,
+    "img": "/image/festival/AI-004.jpg",
+    "info": {
+      "version": 29,
+      "number": 4
+    },
+    "code": 1684,
+    "visible": 1,
+    "related": [
+      "AI-001"
+    ]
+  },
+  {
+    "id": "AI-005",
+    "name": "爆走山車ゴウライ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "機械"
+    ],
+    "cost": 4,
+    "bp": [
+      7000,
+      8000,
+      9000
+    ],
+    "ability": "【スピードムーブ】【狂戦士】\n■ブレーキ故障中！\nこのユニットがフィールドに出た時、可能ならば即時アタックする。\nこのユニットがアタックした時、あなたのトリガーゾーンにあるカードをランダムで1枚破壊し、対戦相手のユニットからランダムで1体に4000ダメージを与える。\nあなたのトリガーゾーンにカードがない場合、代わりに戦闘終了時までこのユニットのBPを-4000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-005.jpg",
+    "info": {
+      "version": 29,
+      "number": 5
+    },
+    "code": 1685,
+    "visible": 1
+  },
+  {
+    "id": "AI-006",
+    "name": "朱雀隊長ヒバナ",
+    "rarity": "vr",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "戦士"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■点火よーい！\nこのユニットがフィールドに出た時、あなたのデッキから赤属性のインターセプトカードをランダムで1枚あなたのトリガーゾーンにセットする。\n■追い打ち三連星\nあなたのインターセプトカードが発動した時、対戦相手のユニットからランダムで1体に［発動したカードのレベル×1000］ダメージを与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-006.jpg",
+    "info": {
+      "version": 29,
+      "number": 6
+    },
+    "code": 1686,
+    "visible": 1
+  },
+  {
+    "id": "AI-007",
+    "name": "鍛炎神ヴァルカン",
+    "rarity": "sr",
+    "type": "unit",
+    "color": 1,
+    "species": [
+      "神",
+      "巨人"
+    ],
+    "cost": 5,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "■星を鋳る炉\nこのユニットがフィールドに出た時、あなたのトリガーゾーンにあるカードを1枚選んで破壊する。そうした場合、破壊したカードの種類によって以下の効果が発動する。\n【ユニット】対戦相手のユニットを1体選ぶ。それに8000ダメージを与える。\n【トリガー】対戦相手の全てのユニットに4000ダメージを与える。\n【インターセプト】対戦相手のユニットからランダムで2体に5000ダメージを与える。\n■一番星のおかわり\nこのユニットがアタックした時、あなたの捨札にある赤属性のカードを1枚選ぶ。それをあなたのトリガーゾーンにセットする。",
+    "originality": 0,
+    "img": "/image/festival/AI-007.jpg",
+    "info": {
+      "version": 29,
+      "number": 7
+    },
+    "code": 1687,
+    "visible": 1
+  },
+  {
+    "id": "AI-008",
+    "name": "たき火番",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 1,
+    "cost": 0,
+    "ability": "■たき火番\nユニットが戦闘した時、戦闘中のユニットからフィールド効果以外の【沈黙】／【不滅】／【氷結】を取り除く。ターン終了時まで戦闘中のあなたのユニットのBPを+2000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-008.jpg",
+    "info": {
+      "version": 29,
+      "number": 8
+    },
+    "code": 1688,
+    "visible": 1
+  },
+  {
+    "id": "AI-009",
+    "name": "飛び火注意報",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 1,
+    "cost": 1,
+    "ability": "■飛び火注意報\n対戦相手のユニットがフィールドに出た時、それに4000ダメージを与える。この効果でそのユニットを破壊した場合、対戦相手のトリガーゾーンにあるカードをランダムで1枚破壊する。",
+    "originality": 0,
+    "img": "/image/festival/AI-009.jpg",
+    "info": {
+      "version": 29,
+      "number": 9
+    },
+    "code": 1689,
+    "visible": 1
+  },
+  {
+    "id": "AI-010",
+    "name": "千輪菊、満開",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 1,
+    "cost": 1,
+    "ability": "■千輪菊、満開\nあなたのターン終了時、あなたのトリガーゾーンにあるこのカード以外のカードを全て破壊する。対戦相手の全てのユニットに［この効果で破壊したカードの枚数×2000］ダメージを与える。\n## 黄",
+    "originality": 0,
+    "img": "/image/festival/AI-010.jpg",
+    "info": {
+      "version": 29,
+      "number": 10
+    },
+    "code": 1690,
+    "visible": 1
+  },
+  {
+    "id": "AI-011",
+    "name": "鐘つきピヨコ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "珍獣"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "■朝ですよ！\nこのユニットがフィールドに出た時、あなたのコスト2以下の行動済ユニットを1体選ぶ。それの行動権を回復する。",
+    "originality": 0,
+    "img": "/image/festival/AI-011.jpg",
+    "info": {
+      "version": 29,
+      "number": 11
+    },
+    "code": 1691,
+    "visible": 1
+  },
+  {
+    "id": "AI-012",
+    "name": "灯盗りのルチカ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "盗賊"
+    ],
+    "cost": 2,
+    "bp": [
+      4000,
+      5000,
+      6000
+    ],
+    "ability": "【隠密】\n■街灯をひとつ\nこのユニットがプレイヤーアタックに成功した時、対戦相手のユニットを1体選ぶ。それに【呪縛】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-012.jpg",
+    "info": {
+      "version": 29,
+      "number": 12
+    },
+    "code": 1692,
+    "visible": 1
+  },
+  {
+    "id": "AI-013",
+    "name": "大時計の番兵",
+    "rarity": "uc",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "機械"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■定刻巡回\nあなたのターン終了時、対戦相手のフィールドに行動済ユニットが2体以上いる場合、このユニットの行動権を回復する。\n■鐘楼の見張り\nこのユニットがブロックした時、対戦相手のユニットを1体選ぶ。それの行動権を消費する。",
+    "originality": 0,
+    "img": "/image/festival/AI-013.jpg",
+    "info": {
+      "version": 29,
+      "number": 13
+    },
+    "code": 1693,
+    "visible": 1
+  },
+  {
+    "id": "AI-014",
+    "name": "暁の舞姫パオラ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "舞姫"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■起動・片足のワルツ\nこのユニットの行動権を消費する。そうした場合、対戦相手の行動権のあるコスト3以下のユニットを1体選ぶ。それの行動権を消費する。",
+    "originality": 0,
+    "img": "/image/festival/AI-014.jpg",
+    "info": {
+      "version": 29,
+      "number": 14
+    },
+    "code": 1694,
+    "visible": 1
+  },
+  {
+    "id": "AI-015",
+    "name": "夜明けを運ぶグリフ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "神獣"
+    ],
+    "cost": 4,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "【無我の境地】\n■東の空へ\nこのユニットがフィールドに出た時、あなたの行動済ユニットを1体選ぶ。それをあなたの手札に戻す。そうした場合、対戦相手の行動済ユニットを1体選ぶ。それを消滅させる。",
+    "originality": 0,
+    "img": "/image/festival/AI-015.jpg",
+    "info": {
+      "version": 29,
+      "number": 15
+    },
+    "code": 1695,
+    "visible": 1
+  },
+  {
+    "id": "AI-016",
+    "name": "時織りのクロッカ",
+    "rarity": "vr",
+    "type": "unit",
+    "color": 2,
+    "species": [
+      "天使"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■選略・長針と短針\nこのユニットがフィールドに出た時、以下の効果から1つを選び発動する。\n①：対戦相手のユニットを1体選ぶ。それの行動権を消費する。\n②：対戦相手の行動済ユニットを1体選ぶ。それの行動権を回復する。そうした場合、あなたの行動済ユニットを2体まで選ぶ。それらの行動権を回復する。",
+    "originality": 0,
+    "img": "/image/festival/AI-016.jpg",
+    "info": {
+      "version": 29,
+      "number": 16
+    },
+    "code": 1696,
+    "visible": 1
+  },
+  {
+    "id": "AI-017",
+    "name": "暁鐘の女神ホーラ",
+    "rarity": "sr",
+    "type": "advanced_unit",
+    "color": 2,
+    "species": [
+      "神"
+    ],
+    "cost": 6,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "■真夜中の十二時\nこのユニットがフィールドに出た時、このユニット以外の全てのユニットの行動権を消費する。\n■夜明けの一時\nこのユニットがアタックした時、このユニット以外のあなたの行動済ユニットと対戦相手の行動済ユニットを1体ずつ選ぶ。選んだあなたのユニットの行動権を回復し、選んだ対戦相手のユニットを消滅させる。",
+    "originality": 0,
+    "img": "/image/festival/AI-017.jpg",
+    "info": {
+      "version": 29,
+      "number": 17
+    },
+    "code": 1697,
+    "visible": 1
+  },
+  {
+    "id": "AI-018",
+    "name": "遅刻厳禁",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 2,
+    "cost": 0,
+    "ability": "■遅刻厳禁\nあなたのユニットがフィールドに出た時、デッキからコスト[あなたのCP×1]のユニットカードをランダムで1枚手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-018.jpg",
+    "info": {
+      "version": 29,
+      "number": 18
+    },
+    "code": 1698,
+    "visible": 1
+  },
+  {
+    "id": "AI-019",
+    "name": "針の巻き戻し",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 2,
+    "cost": 1,
+    "ability": "■針の巻き戻し\nレベル2以上のユニットがアタックした時、それのレベルを-2する。対戦相手のジョーカーゲージを-[低下させたレベル×10]%する。",
+    "originality": 0,
+    "img": "/image/festival/AI-019.jpg",
+    "info": {
+      "version": 29,
+      "number": 19
+    },
+    "code": 1699,
+    "visible": 1
+  },
+  {
+    "id": "AI-020",
+    "name": "門限は日の出まで",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 2,
+    "cost": 1,
+    "ability": "■門限は日の出まで\n対戦相手のターン終了時、対戦相手のフィールドに行動済ユニットが3体以上いる場合、対戦相手の行動済ユニットを2体まで選ぶ。それらを対戦相手の手札に戻す。\n## 青",
+    "originality": 0,
+    "img": "/image/festival/AI-020.jpg",
+    "info": {
+      "version": 29,
+      "number": 20
+    },
+    "code": 1700,
+    "visible": 1
+  },
+  {
+    "id": "AI-021",
+    "name": "氷硝子の白鳥",
+    "rarity": "c",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "海洋"
+    ],
+    "cost": 2,
+    "bp": [
+      4000,
+      5000,
+      6000
+    ],
+    "ability": "【氷結】",
+    "originality": 0,
+    "img": "/image/festival/AI-021.jpg",
+    "info": {
+      "version": 29,
+      "number": 21
+    },
+    "code": 1701,
+    "visible": 1
+  },
+  {
+    "id": "AI-022",
+    "name": "奈落の黒子",
+    "rarity": "c",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "不死"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "■舞台の下へ\nこのユニットが破壊された時、あなたのデッキの上から3枚を捨札に送る。送ったカードの中に【不死】ユニットのカードがある場合、あなたはカードを1枚引く。",
+    "originality": 0,
+    "img": "/image/festival/AI-022.jpg",
+    "info": {
+      "version": 29,
+      "number": 22
+    },
+    "code": 1702,
+    "visible": 1
+  },
+  {
+    "id": "AI-023",
+    "name": "泣き虫マリオネット",
+    "rarity": "uc",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "道化師",
+      "機械"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■涙のアンコール\nこのユニットがフィールドに出た時、ユニットを1体選ぶ。それのレベルを+1する。\nこのユニットが破壊された時、ユニットを1体選ぶ。それのレベルを-1する。",
+    "originality": 0,
+    "img": "/image/festival/AI-023.jpg",
+    "info": {
+      "version": 29,
+      "number": 23
+    },
+    "code": 1703,
+    "visible": 1
+  },
+  {
+    "id": "AI-024",
+    "name": "首斬りシザーズ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "悪魔"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■主役交代\nこのユニットがフィールドに出た時、対戦相手のフィールドにレベル2以上のユニットがいる場合、あなたのユニットを1体選んで破壊する。そうした場合、対戦相手のレベル2以上のユニットを1体選ぶ。それを破壊する。",
+    "originality": 0,
+    "img": "/image/festival/AI-024.jpg",
+    "info": {
+      "version": 29,
+      "number": 24
+    },
+    "code": 1704,
+    "visible": 1
+  },
+  {
+    "id": "AI-025",
+    "name": "水鏡の歌姫ネリネ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "舞姫",
+      "海洋"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■ひとり二重唱\nこのユニットがフィールドに出た時、あなたの捨札にある［水鏡の歌姫ネリネ］を1枚手札に加える。\n■三幕のアリア\nこのユニットがオーバークロックした時、対戦相手は手札を2枚ランダムで捨てる。",
+    "originality": 0,
+    "img": "/image/festival/AI-025.jpg",
+    "info": {
+      "version": 29,
+      "number": 25
+    },
+    "code": 1705,
+    "visible": 1
+  },
+  {
+    "id": "AI-026",
+    "name": "仮面の座長オットー",
+    "rarity": "vr",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "道化師"
+    ],
+    "cost": 4,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■起動・代役指名\nあなたの手札から進化ユニット以外のユニットカードを1枚選んで捨てる。そうした場合、このユニットのレベルを+1する。\n■千の顔\nこのユニットがクロックアップした時、あなたの捨札からコストがこのユニットのレベルと等しい進化ユニット以外のユニットカードを1枚選ぶ。それを【特殊召喚】する。",
+    "originality": 0,
+    "img": "/image/festival/AI-026.jpg",
+    "info": {
+      "version": 29,
+      "number": 26
+    },
+    "code": 1706,
+    "visible": 1
+  },
+  {
+    "id": "AI-027",
+    "name": "氷劇の女王スカディ",
+    "rarity": "sr",
+    "type": "unit",
+    "color": 3,
+    "species": [
+      "神",
+      "舞姫"
+    ],
+    "cost": 5,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "■氷の大舞台\n全てのユニットに【氷結】を与える。\n■開幕・パ・ド・ドゥ\nこのユニットがフィールドに出た時、あなたのフィールドにユニットが4体以下の場合、あなたの捨札にある進化ユニット以外のコスト3以下の青属性のユニットカードを1枚選ぶ。それを【特殊召喚】する。\n■終幕・硝子の喝采\nこのユニットがアタックした時、あなたのユニットを1体選んで破壊する。そうした場合、対戦相手のユニットを1体選ぶ。それを破壊する。\n■雪解けの刻\nあなたのターン終了時、このユニットの基本BPを-2000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-027.jpg",
+    "info": {
+      "version": 29,
+      "number": 27
+    },
+    "code": 1707,
+    "visible": 1
+  },
+  {
+    "id": "AI-028",
+    "name": "楽屋裏の忘れ物",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 3,
+    "cost": 0,
+    "ability": "■楽屋裏の忘れ物\nあなたのユニットが破壊された時、あなたの捨札にあるそのユニットのコスト以下のインターセプトカードを1枚ランダムで手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-028.jpg",
+    "info": {
+      "version": 29,
+      "number": 28
+    },
+    "code": 1708,
+    "visible": 1
+  },
+  {
+    "id": "AI-029",
+    "name": "氷の衣装合わせ",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 3,
+    "cost": 0,
+    "ability": "■氷の衣装合わせ\nあなたのユニットが戦闘した時、戦闘中のユニットを1体選ぶ。それにターン終了時まで【氷結】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-029.jpg",
+    "info": {
+      "version": 29,
+      "number": 29
+    },
+    "code": 1709,
+    "visible": 1
+  },
+  {
+    "id": "AI-030",
+    "name": "喝采なき千秋楽",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 3,
+    "cost": 2,
+    "ability": "■喝采なき千秋楽\n対戦相手のユニットがアタックした時、あなたの捨札にカードが10枚以上ある場合、アタックしているユニットと同じレベルのユニットを全て破壊する。\n## 緑",
+    "originality": 0,
+    "img": "/image/festival/AI-030.jpg",
+    "info": {
+      "version": 29,
+      "number": 30
+    },
+    "code": 1710,
+    "visible": 1
+  },
+  {
+    "id": "AI-031",
+    "name": "くるみ運びのリッカ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "珍獣"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "■大きな背中\nこのユニットがフィールドに出た時、あなたのフィールドにコスト4以上のユニットがいる場合、あなたはカードを1枚引く。",
+    "originality": 0,
+    "img": "/image/festival/AI-031.jpg",
+    "info": {
+      "version": 29,
+      "number": 31
+    },
+    "code": 1711,
+    "visible": 1
+  },
+  {
+    "id": "AI-032",
+    "name": "苔むす大イノシシ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "獣"
+    ],
+    "cost": 3,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "【強制防御】\n■縄張り意識\nこのユニットがブロックした時、戦闘終了時までこのユニットのBPを+3000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-032.jpg",
+    "info": {
+      "version": 29,
+      "number": 32
+    },
+    "code": 1712,
+    "visible": 1
+  },
+  {
+    "id": "AI-033",
+    "name": "木の実の鼓笛隊",
+    "rarity": "uc",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "精霊"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■ちいさな行進曲\nこのユニット以外のあなたのコスト2以下のユニットのBPを+2000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-033.jpg",
+    "info": {
+      "version": 29,
+      "number": 33
+    },
+    "code": 1713,
+    "visible": 1
+  },
+  {
+    "id": "AI-034",
+    "name": "森番の大入道",
+    "rarity": "r",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "巨人"
+    ],
+    "cost": 4,
+    "bp": [
+      7000,
+      8000,
+      9000
+    ],
+    "ability": "■肩ぐるま\nこのユニットがフィールドに出た時、あなたのコスト2以下のユニットを1体選ぶ。それの基本BPを+3000し、【貫通】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-034.jpg",
+    "info": {
+      "version": 29,
+      "number": 34
+    },
+    "code": 1714,
+    "visible": 1
+  },
+  {
+    "id": "AI-035",
+    "name": "角笛士フィンカ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "戦士"
+    ],
+    "cost": 2,
+    "bp": [
+      4000,
+      5000,
+      6000
+    ],
+    "ability": "■起動・おいで、相棒！\nこのユニットの行動権を消費する。そうした場合、あなたの手札にあるコスト4以上の【獣】か【神獣】のユニットカードを1枚選ぶ。ターン終了時までそれのコストを-1する。",
+    "originality": 0,
+    "img": "/image/festival/AI-035.jpg",
+    "info": {
+      "version": 29,
+      "number": 35
+    },
+    "code": 1715,
+    "visible": 1
+  },
+  {
+    "id": "AI-036",
+    "name": "百角獣バロック",
+    "rarity": "vr",
+    "type": "unit",
+    "color": 4,
+    "species": [
+      "神獣"
+    ],
+    "cost": 5,
+    "bp": [
+      7000,
+      8000,
+      9000
+    ],
+    "ability": "【不屈】\n■百の角、千の枝\nこのユニットがフィールドに出た時、対戦相手のユニットを1体選ぶ。あなたのフィールドにあるユニットのコスト1種類につき、それの基本BPを-1500する。\n■森の分け前\nこのユニットが戦闘に勝利した時、あなたの全てのユニットの基本BPを+1000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-036.jpg",
+    "info": {
+      "version": 29,
+      "number": 36
+    },
+    "code": 1716,
+    "visible": 1
+  },
+  {
+    "id": "AI-037",
+    "name": "星狩の賢者ケイローン",
+    "rarity": "sr",
+    "type": "advanced_unit",
+    "color": 4,
+    "species": [
+      "英雄",
+      "獣"
+    ],
+    "cost": 4,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "【神託】\n■一番弟子\nこのユニットがフィールドに出た時、あなたのフィールドにユニットが4体以下の場合、あなたのデッキから進化ユニット以外のコスト2以下のユニットをランダムで1体【特殊召喚】する。それの基本BPを+1000し、【スピードムーブ】を与える。\n■奇跡・師を超える日\nあなたのターン中、このユニット以外のあなたのユニットが戦闘に勝利した時、このユニットに【神託】がある場合、戦闘に勝利したユニットの行動権を回復し、ターン終了時までそれに【貫通】を与える。このユニットの【神託】を取り除く。",
+    "originality": 0,
+    "img": "/image/festival/AI-037.jpg",
+    "info": {
+      "version": 29,
+      "number": 37
+    },
+    "code": 1717,
+    "visible": 1
+  },
+  {
+    "id": "AI-038",
+    "name": "葉っぱの勲章",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 4,
+    "cost": 0,
+    "ability": "■葉っぱの勲章\nあなたのユニットが戦闘した時、それの基本BPを+1000する。それのコストが2以下の場合、代わりに基本BPを+2000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-038.jpg",
+    "info": {
+      "version": 29,
+      "number": 38
+    },
+    "code": 1718,
+    "visible": 1
+  },
+  {
+    "id": "AI-039",
+    "name": "森の長いす",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 4,
+    "cost": 0,
+    "ability": "■森の長いす\nあなたのターン終了時、あなたのフィールドにコストの異なるユニットが3体以上いる場合、あなたの全てのユニットの行動権を回復する。",
+    "originality": 0,
+    "img": "/image/festival/AI-039.jpg",
+    "info": {
+      "version": 29,
+      "number": 39
+    },
+    "code": 1719,
+    "visible": 1
+  },
+  {
+    "id": "AI-040",
+    "name": "巨木の年輪",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 4,
+    "cost": 1,
+    "ability": "■巨木の年輪\nあなたのユニットが戦闘した時、戦闘中のあなたのユニットの基本BPが10000以上の場合、戦闘中の対戦相手のユニットの基本BPを-5000する。そうでない場合、戦闘終了時まで戦闘中のあなたのユニットのBPを+4000する。\n## 紫",
+    "originality": 0,
+    "img": "/image/festival/AI-040.jpg",
+    "info": {
+      "version": 29,
+      "number": 40
+    },
+    "code": 1720,
+    "visible": 1
+  },
+  {
+    "id": "AI-041",
+    "name": "豆忍こつぶ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "忍者",
+      "珍獣"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "【隠密】\n■屋根裏の偵察\nこのユニットがプレイヤーアタックに成功した時、あなたの紫ゲージを+2する。",
+    "originality": 0,
+    "img": "/image/festival/AI-041.jpg",
+    "info": {
+      "version": 29,
+      "number": 41
+    },
+    "code": 1721,
+    "visible": 1
+  },
+  {
+    "id": "AI-042",
+    "name": "提灯おばけのヒョイ",
+    "rarity": "c",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "道化師"
+    ],
+    "cost": 1,
+    "bp": [
+      2000,
+      3000,
+      4000
+    ],
+    "ability": "■裏路地の道案内\n［▼1］このユニットがフィールドに出た時、あなたの紫ゲージが1以下の場合、あなたの紫ゲージを+1する。\n■起動・雪灯籠\n［▲2］あなたの紫ゲージが2以上の場合、フィールドにいるユニットを1体選ぶ。それに【氷結】を与える。あなたの紫ゲージを-2する。",
+    "originality": 0,
+    "img": "/image/festival/AI-042.jpg",
+    "info": {
+      "version": 29,
+      "number": 42
+    },
+    "code": 1722,
+    "visible": 1
+  },
+  {
+    "id": "AI-043",
+    "name": "針売りのツユ",
+    "rarity": "uc",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "魔導士"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■曰くつきの縫い針\nこのユニットがフィールドに出た時、対戦相手のユニットを1体選ぶ。それに【呪傷】を与え、3000ダメージを与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-043.jpg",
+    "info": {
+      "version": 29,
+      "number": 43
+    },
+    "code": 1723,
+    "visible": 1
+  },
+  {
+    "id": "AI-044",
+    "name": "影絵師ムラクモ",
+    "rarity": "r",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "忍者"
+    ],
+    "cost": 2,
+    "bp": [
+      3000,
+      4000,
+      5000
+    ],
+    "ability": "■影絵・百鬼夜行\nこのユニットがフィールドに出た時、あなたのデッキからあなたの手札にあるカードと同名のカードを1枚ランダムで手札に加える。\n■影絵・月隠れ\nこのユニット以外のあなたの【忍者】ユニットに【隠密】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-044.jpg",
+    "info": {
+      "version": 29,
+      "number": 44
+    },
+    "code": 1724,
+    "visible": 1
+  },
+  {
+    "id": "AI-045",
+    "name": "闇市の両替商",
+    "rarity": "r",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "盗賊"
+    ],
+    "cost": 3,
+    "bp": [
+      5000,
+      6000,
+      7000
+    ],
+    "ability": "■起動・宵越しの銭\nあなたの手札からインターセプトカードを1枚選んで捨てる。そうした場合、あなたの紫ゲージを+［捨てたカードのレベル×1］する。\n■釣り銭は要らない\nあなたの紫ゲージが減少した時、あなたはカードを1枚引く。ターン終了時までこのユニットに【沈黙】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-045.jpg",
+    "info": {
+      "version": 29,
+      "number": 45
+    },
+    "code": 1725,
+    "visible": 1
+  },
+  {
+    "id": "AI-046",
+    "name": "縫影のシラヌイ",
+    "rarity": "vr",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "忍者"
+    ],
+    "cost": 4,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "【隠密】\n■忍法・縫い留め\nこのユニットがフィールドに出た時、対戦相手のユニットを1体選ぶ。それに【呪傷】と【強制防御】を与える。\n■忍法・針千本\n［▲1］このユニットがアタックした時、あなたの紫ゲージが1以上の場合、対戦相手の【呪傷】を持つ全てのユニットに3000ダメージを与える。あなたの紫ゲージを-1する。",
+    "originality": 0,
+    "img": "/image/festival/AI-046.jpg",
+    "info": {
+      "version": 29,
+      "number": 46
+    },
+    "code": 1726,
+    "visible": 1
+  },
+  {
+    "id": "AI-047",
+    "name": "血糸公妃カーミラ",
+    "rarity": "sr",
+    "type": "unit",
+    "color": 5,
+    "species": [
+      "不死",
+      "悪魔"
+    ],
+    "cost": 5,
+    "bp": [
+      6000,
+      7000,
+      8000
+    ],
+    "ability": "■緋色の招待状\nこのユニットがフィールドに出た時、対戦相手のユニットを2体まで選ぶ。それらに【呪傷】を与え、3000ダメージを与える。あなたの紫ゲージを+1する。\n■真夜中の抜糸\n対戦相手のターン終了時、あなたの紫ゲージが2以上の場合、ダメージを受けている対戦相手のユニットを1体選ぶ。それに、そのユニットが受けているダメージと同じダメージを与える。\n■闇夜に消ゆ\nあなたのフィールドにユニットが3体以上いる場合、このユニットに【加護】と【隠密】を与える。",
+    "originality": 0,
+    "img": "/image/festival/AI-047.jpg",
+    "info": {
+      "version": 29,
+      "number": 47
+    },
+    "code": 1727,
+    "visible": 1
+  },
+  {
+    "id": "AI-048",
+    "name": "打ち上げの合図",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 5,
+    "cost": 0,
+    "ability": "■打ち上げの合図\nあなたのユニットがアタックした時、あなたの紫ゲージを+1する。このカードのレベルが2以上の場合、さらにあなたはカードを1枚引く。",
+    "originality": 0,
+    "img": "/image/festival/AI-048.jpg",
+    "info": {
+      "version": 29,
+      "number": 48
+    },
+    "code": 1728,
+    "visible": 1
+  },
+  {
+    "id": "AI-049",
+    "name": "煙に巻け！",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 5,
+    "cost": 0,
+    "ability": "■選略・煙に巻け！\nあなたのユニットが戦闘した時、以下の効果から1つを選び発動する。\n①：戦闘中のあなたのユニットをあなたの手札に戻す。あなたの紫ゲージを+1する。\n②：［▲2］あなたの紫ゲージが2以上の場合、戦闘中の対戦相手のユニットを対戦相手の手札に戻す。あなたの紫ゲージを-2する。",
+    "originality": 0,
+    "img": "/image/festival/AI-049.jpg",
+    "info": {
+      "version": 29,
+      "number": 49
+    },
+    "code": 1729,
+    "visible": 1
+  },
+  {
+    "id": "AI-050",
+    "name": "千本目の針",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 5,
+    "cost": 1,
+    "ability": "■千本目の針\n［▲1］対戦相手のユニットがアタックした時、あなたの紫ゲージが1以上の場合、アタックしているユニットに4000ダメージを与える。それが【呪傷】を持っている場合、代わりにそれを破壊する。あなたの紫ゲージを-1する。\n## 無色",
+    "originality": 0,
+    "img": "/image/festival/AI-050.jpg",
+    "info": {
+      "version": 29,
+      "number": 50
+    },
+    "code": 1730,
+    "visible": 1
+  },
+  {
+    "id": "AI-051",
+    "name": "お祭りのしおり",
+    "rarity": "c",
+    "type": "trigger",
+    "color": 6,
+    "cost": 0,
+    "ability": "■お祭りのしおり\nあなたのユニットがフィールドに出た時、あなたのデッキからそのユニットと同じ種族を持つ別名のユニットカードを1枚ランダムで手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-051.jpg",
+    "info": {
+      "version": 29,
+      "number": 51
+    },
+    "code": 1731,
+    "visible": 1
+  },
+  {
+    "id": "AI-052",
+    "name": "おひとり様一回限り",
+    "rarity": "c",
+    "type": "trigger",
+    "color": 6,
+    "cost": 0,
+    "ability": "■おひとり様一回限り\nあなたのターン終了時、あなたの手札が0枚の場合、あなたはカードを2枚引く。",
+    "originality": 0,
+    "img": "/image/festival/AI-052.jpg",
+    "info": {
+      "version": 29,
+      "number": 52
+    },
+    "code": 1732,
+    "visible": 1
+  },
+  {
+    "id": "AI-053",
+    "name": "舞台袖の花束",
+    "rarity": "uc",
+    "type": "trigger",
+    "color": 6,
+    "cost": 0,
+    "ability": "■舞台袖の花束\nあなたのユニットがオーバークロックした時、あなたの捨札にあるそのユニットと同名のカードを2枚まで手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-053.jpg",
+    "info": {
+      "version": 29,
+      "number": 53
+    },
+    "code": 1733,
+    "visible": 1
+  },
+  {
+    "id": "AI-054",
+    "name": "屋台の大当たり",
+    "rarity": "r",
+    "type": "trigger",
+    "color": 6,
+    "cost": 0,
+    "ability": "■屋台の大当たり\nあなたのユニットがプレイヤーアタックに成功した時、あなたのデッキからランダムで3枚を公開する。対戦相手はその中から1枚を選び、あなたの手札に加える。そのカードのコストがアタックしたユニットのコストと同じ場合、あなたのCPを+2する。",
+    "originality": 0,
+    "img": "/image/festival/AI-054.jpg",
+    "info": {
+      "version": 29,
+      "number": 54
+    },
+    "code": 1734,
+    "visible": 1
+  },
+  {
+    "id": "AI-055",
+    "name": "閉幕後の拍手",
+    "rarity": "vr",
+    "type": "trigger",
+    "color": 6,
+    "cost": 0,
+    "ability": "■閉幕後の拍手\n対戦相手のターン終了時、あなたのフィールドにユニットが0体で、対戦相手のフィールドにユニットが3体以上いる場合、あなたのデッキからコストの異なるユニットカードを3枚までランダムで手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-055.jpg",
+    "info": {
+      "version": 29,
+      "number": 55
+    },
+    "code": 1735,
+    "visible": 1
+  },
+  {
+    "id": "AI-056",
+    "name": "背くらべ",
+    "rarity": "c",
+    "type": "intercept",
+    "color": 6,
+    "cost": 0,
+    "ability": "■背くらべ\nあなたのユニットが戦闘した時、戦闘中のあなたのユニットのコストが戦闘中の対戦相手のユニットのコストより低い場合、戦闘終了時まで戦闘中のあなたのユニットのBPを+［コストの差×1000＋1000］する。",
+    "originality": 0,
+    "img": "/image/festival/AI-056.jpg",
+    "info": {
+      "version": 29,
+      "number": 56
+    },
+    "code": 1736,
+    "visible": 1
+  },
+  {
+    "id": "AI-057",
+    "name": "迷子のお知らせ",
+    "rarity": "uc",
+    "type": "intercept",
+    "color": 6,
+    "cost": 0,
+    "ability": "■迷子のお知らせ\nあなたのユニットが効果によって手札に戻された時、そのカードのコストを-1する。対戦相手の効果だった場合、代わりに-2する。あなたの手札が5枚以下の場合、あなたはカードを1枚引く。",
+    "originality": 0,
+    "img": "/image/festival/AI-057.jpg",
+    "info": {
+      "version": 29,
+      "number": 57
+    },
+    "code": 1737,
+    "visible": 1
+  },
+  {
+    "id": "AI-058",
+    "name": "仮面の取り替えっこ",
+    "rarity": "r",
+    "type": "intercept",
+    "color": 6,
+    "cost": 0,
+    "ability": "■仮面の取り替えっこ\nあなたのユニットがフィールドに出た時、あなたの手札を1枚選んでデッキに戻す。そうした場合、あなたのデッキから戻したカードと同じコストで別名のカードを1枚選んで手札に加える。",
+    "originality": 0,
+    "img": "/image/festival/AI-058.jpg",
+    "info": {
+      "version": 29,
+      "number": 58
+    },
+    "code": 1738,
+    "visible": 1
+  },
+  {
+    "id": "AI-059",
+    "name": "一夜の大舞台",
+    "rarity": "vr",
+    "type": "intercept",
+    "color": 6,
+    "cost": 0,
+    "ability": "■一夜の大舞台\nあなたのターン開始時、あなたのフィールドにユニットが1体の場合、それにターン終了時まで【貫通】と【無我の境地】を与え、BPを+5000する。",
+    "originality": 0,
+    "img": "/image/festival/AI-059.jpg",
+    "info": {
+      "version": 29,
+      "number": 59
+    },
+    "code": 1739,
+    "visible": 1
+  },
+  {
+    "id": "AI-060",
+    "name": "祭りのあとさき",
+    "rarity": "sr",
+    "type": "intercept",
+    "color": 6,
+    "cost": 2,
+    "ability": "■祭りのあとさき\n対戦相手のターン終了時、あなたのライフが対戦相手のライフより3以上少ない場合、お互いのプレイヤーはそれぞれ自分のユニットを1体選ぶ。選ばれたユニット以外の全てのユニットを持ち主の手札に戻す。\n## JOKER\n新アルカナ候補 TEMPERANCE（節制）。二つの杯に水を移し替える図柄から、手札と伏せ札、敵味方のレベル、双方の盤面を調整する3枚。",
+    "originality": 0,
+    "img": "/image/festival/AI-060.jpg",
+    "info": {
+      "version": 29,
+      "number": 60
+    },
+    "code": 1740,
+    "visible": 1
+  },
+  {
+    "id": "リトル・ミクスチャー",
+    "name": "TEMPERANCE",
+    "type": "joker",
+    "cost": 0,
+    "ability": "■リトル・ミクスチャー\nあなたのトリガーゾーンにあるカードを1枚選ぶ。それをあなたの手札に戻す。そうした場合、あなたのデッキからトリガーカードをランダムで1枚あなたのトリガーゾーンにセットする。",
+    "originality": 0,
+    "img": "/image/festival/temperance.jpg",
+    "info": {
+      "version": 0,
+      "number": 0
+    },
+    "gauge": "小"
+  },
+  {
+    "id": "ツイン・ゴブレット",
+    "name": "TEMPERANCE",
+    "type": "joker",
+    "cost": 1,
+    "ability": "■ツイン・ゴブレット\n対戦相手のレベル2以上のユニットを1体選ぶ。それのレベルを1にする。あなたのユニットを1体選ぶ。それのレベルをこの効果で下げたレベルの数だけ上げる。",
+    "originality": 0,
+    "img": "/image/festival/temperance.jpg",
+    "info": {
+      "version": 0,
+      "number": 0
+    },
+    "gauge": "中"
+  },
+  {
+    "id": "イーブン・スケール",
+    "name": "TEMPERANCE",
+    "type": "joker",
+    "cost": 4,
+    "ability": "■イーブン・スケール\n対戦相手のユニットがあなたのユニットより多い場合、対戦相手のユニットを［お互いのユニット数の差］体まで選ぶ。それらを消滅させる。",
+    "originality": 0,
+    "img": "/image/festival/temperance.jpg",
+    "info": {
+      "version": 0,
+      "number": 0
+    },
+    "gauge": "大"
   }
 ]
