@@ -62,6 +62,7 @@ export type DeltaEffect =
   }
   | {
     type: 'damage';
+    cause: 'battle' | 'effect';
     value: number;
   }
   | {
